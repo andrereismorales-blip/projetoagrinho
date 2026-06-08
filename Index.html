@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Concurso Agrinho 2026 - Robótica</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-seedling"></i> Agrinho <span>Robótica 2026</span>
+        </div>
+        <nav>
+            <a href="#sobre">Sobre</a>
+            <a href="#equipes">Equipes</a>
+            <a href="#premios">Premiação</a>
+            <a href="#inscricao" class="btn-nav">Inscreva-se</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <span class="badge">Inscrições Abertas até 08 de Junho</span>
+            <h1>Agro forte, futuro sustentável</h1>
+            <p>Equilíbrio entre produção e meio ambiente. Transforme sua ideia criativa em inovação tecnológica na categoria Robótica!</p>
+            <a href="#inscricao" class="btn-principal">Garantir Nossa Vaga <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <section id="sobre" class="container">
+        <div class="titulo-secao">
+            <h2>O Concurso</h2>
+            <p>Aberto para qualquer professor e estudante da rede pública estadual do Paraná!</p>
+        </div>
+        
+        <div class="cards-grid">
+            <div class="card">
+                <i class="fa-solid fa-graduation-cap icone-card"></i>
+                <h3>Quem pode participar?</h3>
+                <p>Estudantes do Ensino Fundamental II e Ensino Médio. Não precisa ser de uma turma específica de robótica!</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-gears icone-card"></i>
+                <h3>Evolução Contínua</h3>
+                <p>O protótipo não precisa estar 100% pronto agora! Inscreva a ideia e atualize o projeto no Drive ao longo do tempo.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-file-signature icone-card"></i>
+                <h3>Etapa Escolar</h3>
+                <p>Ganta sua vaga preenchendo os objetivos gerais. Todos os participantes recebem certificado de menção honrosa.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="equipes" class="bg-leve">
+        <div class="container duas-colunas">
+            <div class="conteudo-texto">
+                <h2>União de Habilidades</h2>
+                <p>As equipes devem ser formadas por <strong>4 estudantes e 1 professor orientador</strong>. Aproveite a oportunidade para integrar perfis diferentes:</p>
+                <ul class="lista-habilidades">
+                    <li><i class="fa-solid fa-brain"></i> <strong>O Pensador:</strong> Aquele que brilha na lógica e programação.</li>
+                    <li><i class="fa-solid fa-wrench"></i> <strong>O Construtor:</strong> Quem tem facilidade com montagem manual e materiais alternativos.</li>
+                    <li><i class="fa-solid fa-leaf"></i> <strong>O Pesquisador:</strong> Aquele apaixonado por meio ambiente e sustentabilidade.</li>
+                    <li><i class="fa-solid fa-comments"></i> <strong>O Comunicador:</strong> Quem adora defender a ideia e apresentar o projeto.</li>
+                </ul>
+            </div>
+            <div class="imagem-placeholder">
+                <i class="fa-solid fa-users-gear"></i>
+                <p>Foco na cooperação e resolução de problemas</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="premios" class="container">
+        <div class="titulo-secao">
+            <h2>Premiação e Reconhecimento</h2>
+            <p>Seu esforço e inovação valorizados na Final Estadual</p>
+        </div>
+        <div class="premio-destaque">
+            <div class="premio-icone">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+            </div>
+            <div class="premio-texto">
+                <h3>Os 32 Melhores Projetos</h3>
+                <p>Cada subcategoria premiará as melhores equipes na Final Estadual com:</p>
+                <ul>
+                    <li><i class="fa-solid fa-check"></i> 1 Smartphone para cada aluno da equipe</li>
+                    <li><i class="fa-solid fa-check"></i> 1 Smartphone para o professor orientador</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="inscricao" class="bg-verde-escuro">
+        <div class="container-pequeno">
+            <h2>Inscreva sua Equipe</h2>
+            <p>Preencha os dados iniciais do protótipo para garantir a participação até 08/06/2026.</p>
+            
+            <form id="form-agrinho" class="formulario">
+                <div class="grupo-campo">
+                    <label for="nome-projeto">Nome do Projeto / Protótipo</label>
+                    <input type="text" id="nome-projeto" required placeholder="Ex: Irrigador Solar Inteligente">
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="nome-professor">Nome do Professor Orientador</label>
+                    <input type="text" id="nome-professor" required placeholder="Nome completo">
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="link-drive">Link Compartilhado do Drive (Fotos/Vídeos)</label>
+                    <input type="url" id="link-drive" required placeholder="https://drive.google.com/...">
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="descricao">Objetivos Gerais e Descrição da Ideia</label>
+                    <textarea id="descricao" rows="4" required placeholder="Descreva brevemente como seu projeto une o Agro forte ao futuro sustentável..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-enviar">Enviar Inscrição <i class="fa-solid fa-paper-plane"></i></button>
+            </form>
+            <div id="mensagem-sucesso" class="escondido">
+                <i class="fa-solid fa-circle-check"></i>
+                <h3>Inscrição realizada com sucesso!</h3>
+                <p>Parabéns! Lembre-se que você pode atualizar o link do Drive com a evolução do protótipo.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Concurso Agrinho - Categoria Robótica. Parceria SEED-PR / NRE.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
