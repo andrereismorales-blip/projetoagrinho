@@ -1,0 +1,280 @@
+/* Configurações Gerais e Cores */
+:root {
+    --verde-principal: #2e7d32;
+    --verde-claro: #4caf50;
+    --verde-escuro: #1b5e20;
+    --cinza-fundo: #f4f6f4;
+    --texto-escuro: #212121;
+    --texto-claro: #ffffff;
+    --suave-transicao: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #ffffff;
+    color: var(--texto-escuro);
+    line-height: 1.6;
+}
+
+.container {
+    padding: 80px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.container-pequeno {
+    padding: 60px 20px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.bg-leve { background-color: var(--cinza-fundo); }
+.bg-verde-escuro { background-color: var(--verde-escuro); color: var(--texto-claro); }
+
+/* Header / Navbar */
+header {
+    background-color: rgba(255, 255, 255, 0.95);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--verde-escuro);
+}
+
+.logo span { color: var(--verde-claro); }
+
+nav a {
+    text-decoration: none;
+    color: var(--texto-escuro);
+    margin-left: 20px;
+    font-weight: 500;
+    transition: var(--suave-transicao);
+}
+
+nav a:hover { color: var(--verde-principal); }
+
+.btn-nav {
+    background-color: var(--verde-principal);
+    color: white !important;
+    padding: 8px 20px;
+    border-radius: 20px;
+}
+
+.btn-nav:hover { background-color: var(--verde-claro); }
+
+/* Banner Principal (Hero) */
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1530595467537-0b5996c41f2d?auto=format&fit=crop&q=80&w=1470') no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero-content {
+    max-width: 800px;
+    color: white;
+}
+
+.badge {
+    background-color: var(--verde-claro);
+    padding: 6px 15px;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    margin: 20px 0;
+    font-weight: 800;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.btn-principal {
+    display: inline-block;
+    background-color: var(--verde-claro);
+    color: white;
+    text-decoration: none;
+    padding: 15px 35px;
+    font-weight: bold;
+    border-radius: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: var(--suave-transicao);
+}
+
+.btn-principal:hover {
+    background-color: var(--verde-principal);
+    transform: translateY(-2px);
+}
+
+/* Seções e Cards */
+.titulo-secao {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.titulo-secao h2 { font-size: 2.5rem; color: var(--verde-escuro); }
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1max));
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    transition: var(--suave-transicao);
+}
+
+.card:hover { transform: translateY(-5px); }
+
+.icone-card {
+    font-size: 2.5rem;
+    color: var(--verde-claro);
+    margin-bottom: 20px;
+}
+
+/* Estrutura de Duas Colunas */
+.duas-colunas {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.conteudo-texto, .imagem-placeholder { flex: 1; }
+
+.imagem-placeholder {
+    background-color: #e0eade;
+    height: 350px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--verde-principal);
+    text-align: center;
+    padding: 20px;
+}
+
+.imagem-placeholder i { font-size: 5rem; margin-bottom: 15px; }
+
+.lista-habilidades { list-style: none; margin-top: 20px; }
+.lista-habilidades li { margin-bottom: 15px; font-size: 1.1rem; }
+.lista-habilidades i { color: var(--verde-claro); margin-right: 10px; }
+
+/* Premiação */
+.premio-destaque {
+    background: var(--cinza-fundo);
+    display: flex;
+    align-items: center;
+    padding: 40px;
+    border-radius: 15px;
+    border-left: 8px solid var(--verde-claro);
+}
+
+.premio-icone { font-size: 4rem; color: var(--verde-principal); margin-right: 40px; }
+.premio-texto h3 { font-size: 1.8rem; margin-bottom: 10px; }
+.premio-texto ul { list-style: none; margin-top: 10px; }
+.premio-texto li { margin-bottom: 5px; font-weight: 600; }
+
+/* Formulário de Inscrição */
+#inscricao h2, #inscricao p { text-align: center; margin-bottom: 10px; }
+#inscricao p { margin-bottom: 40px; opacity: 0.8; }
+
+.formulario {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    color: var(--texto-escuro);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.grupo-campo { margin-bottom: 20px; }
+.grupo-campo label { display: block; margin-bottom: 8px; font-weight: 600; }
+.grupo-campo input, .grupo-campo textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: var(--suave-transicao);
+}
+
+.grupo-campo input:focus, .grupo-campo textarea:focus {
+    border-color: var(--verde-claro);
+    outline: none;
+}
+
+.btn-enviar {
+    background-color: var(--verde-principal);
+    color: white;
+    border: none;
+    width: 100%;
+    padding: 15px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: var(--suave-transicao);
+}
+
+.btn-enviar:hover { background-color: var(--verde-escuro); }
+
+/* Mensagem de Sucesso */
+.escondido { display: none; }
+#mensagem-sucesso {
+    background: white;
+    color: var(--texto-escuro);
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+}
+#mensagem-sucesso i { font-size: 4rem; color: var(--verde-claro); margin-bottom: 15px; }
+
+/* Rodapé */
+footer {
+    background-color: #111;
+    color: #777;
+    text-align: center;
+    padding: 30px;
+    font-size: 0.9rem;
+}
+
+/* Responsividade (Para Celulares) */
+@media (max-width: 768px) {
+    header { padding: 20px; }
+    nav { display: none; } /* Simplificação para mobile */
+    .hero h1 { font-size: 2.3rem; }
+    .duas-colunas { flex-direction: column; }
+    .premio-destaque { flex-direction: column; text-align: center; }
+    .premio-icone { margin-right: 0; margin-bottom: 20px; }
+}
